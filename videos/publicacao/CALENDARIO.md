@@ -1,17 +1,18 @@
 # Calendário de publicação — vídeos longos
 
-**Regra:** 1 vídeo por semana, sempre terça ou quinta, 19h. Durações são as reais medidas nos arquivos.
-Subir tudo de uma vez faz os vídeos competirem entre si pelo mesmo público.
+**Regra:** 1 vídeo por semana, sempre terça ou quinta, 19h.
+Subir 6 de uma vez faz os vídeos competirem entre si pelo mesmo público.
 
 | # | Data sugerida | Vídeo | Duração |
 |---|---|---|---|
-| 1 | 26/11 (qui) | O Vale dos Ossos Secos | 2min12 |
-| 2 | 01/12 (ter) | Deus Não Desiste de Você | 2min02 |
-| 3 | 08/12 (ter) | Qual o Tamanho do Seu Deus? | 2min01 |
-| 4 | 15/12 (ter) | Deixe de Ser Cego | 1min42 |
-| 5 | 22/12 (ter) | Não Temas, Crê Somente | 1min48 |
-| 6 | 29/12 (ter) | Salmo 150 | 1min26 |
-| 7 | 05/01/27 (ter) | A Mensagem da Cruz | 2min18 |
+| 1 | 26/11 (qui) | O Vale dos Ossos Secos | ~2min15 |
+| 2 | 01/12 (ter) | Deus Não Desiste de Você | ~2min15 |
+| 3 | 08/12 (ter) | Qual o Tamanho do Seu Deus? | ~2min15 |
+| 4 | 15/12 (ter) | Deixe de Ser Cego | ~2min15 |
+| 5 | 22/12 (ter) | Não Temas, Crê Somente | ~2min15 |
+| 6 | 29/12 (ter) | Salmo 150 | ~2min15 |
+| 7 | 05/01/27 (ter) | A Mensagem da Cruz | ~2min15 |
+| 8 | 12/01/27 (ter) | Eu Prefiro Adorar | ~2min15 |
 
 ## Retenção — o que medir na primeira semana
 
